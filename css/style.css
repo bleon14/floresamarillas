@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: arial, helvetica, sans-serif;
+}
+
+
+
+.main{
+    background-color: yellow;
+    width: 100;
+    height: 200%; /* para que los % funcionen en hijos */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+}
+.cabecera {
+  width: 70%;                  /* ancho relativo a la pantalla */
+  max-width: 1000px;           /* ancho máximo */
+  aspect-ratio: 16/9;          /* mantiene proporción del GIF */
+  
+  background-image: url("/gif/bella.gif"); 
+  background-size: contain;     /* muestra el GIF completo */
+  background-repeat: no-repeat;
+  background-position: center;
+  
+  border-radius: 20px;         /* bordes redondeados */
+  overflow: hidden;            /* recorta el GIF dentro de los bordes */
+  
+  margin: 20px auto 0 auto;    /* margen arriba + centrado horizontal */
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cabecera2 {
+  width: 70%;                  /* ancho relativo a la pantalla */
+  max-width: 1000px;           /* ancho máximo */
+  aspect-ratio: 16/9;          /* mantiene proporción del GIF */
+  
+  background-image: url("/gif/bella.gif"); 
+  background-size: contain;     /* muestra el GIF completo */
+  background-repeat: no-repeat;
+  background-position: center;
+  
+  border-radius: 20px;         /* bordes redondeados */
+  overflow: hidden;            /* recorta el GIF dentro de los bordes */
+  
+  margin: 20px auto 0 auto;    /* margen arriba + centrado horizontal */
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bloques {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columnas */
+  grid-template-rows: repeat(2, 1fr);    /* 2 filas */
+  gap: 20px;
+  width: 90%;
+  max-width: 1200px;
+  margin: 20px auto;
+}
+
+.bloque {
+  background-color: teal;
+  border-radius: 15px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center; /* centra horizontalmente la foto */
+  align-items: center;     /* centra verticalmente la foto */
+  height: 300px;           /* altura fija de todos los bloques */
+  width: 100%;             /* ancho ocupa toda la columna */
+}
+
+.bloque img {
+  max-width: 90%;    /* limita el tamaño máximo de la imagen */
+  max-height: 90%;   /* evita que se salga del bloque */
+  object-fit: cover; /* mantiene proporción y rellena espacio */
+  display: block;
+}
+
+
+
+.navegacion {
+  display: flex;
+  justify-content: center; /* centra horizontalmente los enlaces */
+  gap: 20px;               /* espacio entre los enlaces */
+  margin: 20px 0;          /* margen superior e inferior */
+}
+
+.navegacion a {
+  text-decoration: none;   /* quita subrayado */
+  color: black;            /* color del texto */
+  font-weight: bold;       /* texto en negrita */
+  font-size: 1.2rem;       /* tamaño de texto */
+}
+
+.navegacion a:hover {
+  color: tomato;           /* efecto al pasar el mouse */
+}
+
+/* Footer centrado */
+footer {
+  text-align: center;      /* centra todo el contenido del footer */
+  margin: 20px 0;
+}
+
+footer h1 {
+  text-align: center;
+    color: black;            /* color del texto */
+  font-size: 1.5rem;
+  font-weight: bold;
+}
